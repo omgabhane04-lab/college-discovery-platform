@@ -44,7 +44,7 @@ export async function GET(req: NextRequest) {
         select: {
           id: true, name: true, slug: true, location: true, state: true,
           type: true, rating: true, totalFees: true, coursesOffered: true,
-          placements: true,
+          placements: true,imageUrl: true,
           _count: { select: { reviews: true, savedBy: true } },
         },
       }),
